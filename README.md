@@ -1,20 +1,47 @@
 <div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+  <img width="1200" height="475" alt="Project Banner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
 </div>
 
-# Run and deploy your AI Studio app
+<h1 align="center">🌹 Rose Day Interactive Website</h1>
 
-This contains everything you need to run your app locally.
+<p align="center">
+A cinematic, animated and interactive Rose Day web experience built using React, Vite and Tailwind CSS.
+</p>
 
-View your app in AI Studio: https://ai.studio/apps/drive/10acsRwqP9ClpHsHfz_73qI344HQsGCbG
+<p align="center">
+Crafted with ❤️ by <strong>Sunny</strong>
+</p>
 
-## Run Locally
+---
 
-**Prerequisites:**  Node.js
+## ✨ Features
 
+- Interactive blooming rose animation  
+- Smooth transitions & cinematic feel  
+- Particle effects & glow UI  
+- Fully responsive layout  
+- Fast Vite-powered performance  
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+---
+
+## 🧠 Tech Stack
+
+| Tech | Usage |
+|-----|------|
+| ⚛️ React | UI & components |
+| ⚡ Vite | Lightning fast dev server |
+| 🎨 Tailwind CSS | Styling & animations |
+| ✨ Modern JS | Interactions |
+
+---
+
+## 🚀 Run Locally
+
+### Prerequisites
+- Node.js installed
+
+### Setup
+
+```bash
+npm install
+npm run dev
